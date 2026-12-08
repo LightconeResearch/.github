@@ -61,7 +61,7 @@ These projects are in early alpha and evolve quickly: interfaces may change betw
 
 | | Project | What it does |
 |---|---|---|
-| **Specification** | [astra-spec](https://github.com/astra-project/astra-spec), [astra-tools](https://github.com/astra-project/astra-tools) | ASTRA (*Agentic Schema for Transparent Research Analysis*), a declarative YAML format for an analysis's inputs, outputs, decisions and evidence, plus the `astra` CLI to validate it. Docs at [astra-spec.org](https://astra-spec.org). |
+| **Specification** | [astra-spec](https://github.com/astra-project/astra-spec), [astra-tools](https://github.com/astra-project/astra-tools) | ASTRA (*Agentic Schema for Transparent Research Artifacts*), a declarative YAML format for an analysis's inputs, outputs, decisions and evidence, plus the `astra` CLI to validate it. Docs at [astra-spec.org](https://astra-spec.org). |
 | **Workflow** | [lightcone-cli](https://github.com/LightconeResearch/lightcone-cli) | The `lc` execution layer: turns an `astra.yaml` into results across every universe of decisions, in locked environments, locally or on Slurm, with a provenance record for every output. |
 | **Agentic** | [agent-skills](https://github.com/LightconeResearch/agent-skills) | Plugins that teach Claude Code, Codex and other agents the Lightcone stack, following the open [Agent Skills](https://agentskills.io) standard. |
 
